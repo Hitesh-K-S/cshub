@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f16828; /* Set the desired background color */
+}
+
+header {
+  background-color: #007bff;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  height: 80px; /* Set a fixed height for the header */
+}
+
+header h1 {
+  font-size: 56px; /* Set the desired font size */
+  margin: 0;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px; /* Adjust padding as needed */
+  margin: 20px; /* Adjust margin as needed */
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  width: 340px; /* Set the width of each card */
+  height: 233.433px; /* Set the height of each card */
+  max-height: 200px; /* Set the maximum height of the card */
+  overflow: hidden; /* Hide overflowing content */
+}
+
+.card h2 {
+  margin-bottom: 10px; /* Adjust as needed */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #007bff;
+}
+
+.card p {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Us</h1>
+  </header>
+  <button onclick="goBack()">Go Back</button>
+
+<script>
+function goBack() {
+  window.history.back();
+}
+</script>
+  
+  <div class="container">
+    <section class="card">
+      <h2>Our Mission</h2>
+      <p>To revolutionize the way attendance and grading are managed in educational institutions by providing innovative digital solutions that enhance efficiency, accuracy, and convenience for both teachers and students.</p>
+    </section>
+    
+    <section class="card">
+      <h2>Our Team</h2>
+      <p>This project was developed by Hitesh and Sujan. They collaborated to develop this platform with the goal of improving the educational experience for both teachers and students.</p>    </section>
+    
+    <section class="card">
+      <h2>Resources</h2>
+      <p>Click the link below to watch:</p>
+      <a href="https://youtube.com/playlist?list=PL0-e1OMq5RP4LVmPKRljF5vAU3-Jx3yWQ&si=ycHpKsGHenFitKZM" target="_blank">Watch Now</a>>
+          
+    </section>
+    
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>+91 000-000-0000</p>
+      <p>+91 000-000-0000</p>
+      <h2>Mail us at</h2>
+      <p>cshub@gmail.com</p>
+
+    </section>
+  </div>
+</body>
+</html>

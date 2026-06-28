@@ -1,0 +1,184 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: wheat; /* Warm background color */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #231a35; /* Warm background color */
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border: 3px solid #231a35;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8e625b; /* Dark brown text color */
+    font-weight: bold;
+    transition: color 0.3s ease;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #bf6957; /* Lighter brown on hover */
+    background-color: #f5e6e2; /* Light warm beige background on hover */
+}
+
+/* Dropdown Styles */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+h2 {
+    color: gray; /* Dark brown heading color */
+    margin-bottom: 20px;
+}
+
+/* Button Styles */
+button {
+    background-color: #8e4d46d0; /* Warm red button color */
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #8e4d46; /* Darker red on hover */
+}
+
+/* Form Styles */
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #8e625b; /* Dark brown label color */
+}
+
+input[type="text"],
+input[type="date"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #d9b7ad; /* Light brown border color */
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #d9b7ad; /* Light brown border color */
+}
+
+th {
+    background-color: #bf6957; /* Warm red header background */
+    color: #fff;
+}
+
+/* Notification Styles */
+.notification {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: #f5e6e2; /* Light warm beige notification background */
+    color: #8e625b; /* Dark brown notification text color */
+    border: 1px solid #d9b7ad; /* Light brown border color */
+}
+
+/* Error Styles */
+.error {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: #f8d7da; /* Light warm red error background */
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+ /* Pagination Styles */
+ .pagination {
+    text-align: center; /* Centers the pagination links */
+    margin-top: 20px; /* Adds space between the table and pagination */
+}
+
+.pagination a, .pagination span {
+    display: inline-block; /* Displays pagination links in a row */
+    padding: 8px 16px; /* Adds padding to each pagination link */
+    margin: 0 5px; /* Adds space between pagination links */
+    border: 1px solid #ccc; /* Adds a border around pagination links */
+    color: #333; /* Sets text color for pagination links */
+    text-decoration: none; /* Removes underline from pagination links */
+    cursor: pointer; /* Changes cursor to pointer when hovering over pagination links */
+}
+
+.pagination a:hover {
+    background-color: #f4f4f4; /* Changes background color of pagination links on hover */
+}
+
+.pagination .current {
+    background-color: #007bff; /* Sets background color for the current page link */
+    color: #fff; /* Sets text color for the current page link */
+}

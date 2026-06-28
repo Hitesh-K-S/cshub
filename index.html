@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Website</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        body {
+            align-items: auto;
+            min-height: 100vh;
+            background-color: #f16828;
+        }
+        #bg_img {
+            margin-left: 0px;
+            width: 32.2%;
+            height:32.2%;
+            z-index: -1;
+            background-size: contain;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+
+        }
+        header {
+            text-align: center;
+            padding: 20px 0;
+            color: #fff;
+        }
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            
+
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+    color:antiquewhite; 
+    font-weight: bold;
+    transition: color 0.3s ease;
+    display: inline-block;
+    padding: 10px 10px;
+    font-size: 22px;
+    border-radius: 5px;
+    border: 2px solid none; 
+        }
+        nav ul li a:hover {
+           color:#f16828; /* Change to desired hover color */
+           background-color: #f8f4f4e2; 
+        
+        }
+        .main-content {
+            background-color: #fff;
+            padding: 20px;
+        }
+        .main-content p {
+            font-size: 23px;
+            text-align: center;
+        }
+        footer{
+            background-color:#fff;
+            color:black;
+            text-align: center;
+            padding:5px;
+            position:fixed;
+            bottom:0;
+            width:100%;
+        }
+    </style>
+</head>
+<body>
+    
+        <div class="container">
+            <h1 style="text-align: center; margin: 1rem 0 0.5rem 0; ">Welcome to Computer Science Hub</h1>
+       <div>     <nav>
+                <ul>
+                    <li><a href="./login/login.html">Student Login</a></li>
+                    <li> <a href="./registration/register.html">Student Registration</a></li>
+                    <li><a href="./login/admin_login.html">Admin Login</a></li>
+                    <li><a href="mailto:sujan@gmail.com">Contact Admin</a></li>
+                    <li><a href="./about_us.html">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+        </div>
+    <div style="text-align: center;">
+        <img id="bg_img" src="./bg_img/Designer1.png" ></img>
+    </div>
+    <footer>
+    <section class="main-content">
+        <div class="container">
+            <p>Website is only for Third year CS students. </p>
+        </div>
+    </section>
+</footer>
+</body>
+</html>
